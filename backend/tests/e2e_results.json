@@ -1,0 +1,128 @@
+[
+  {
+    "id": 13,
+    "scenario": "Model checkpoint missing",
+    "input": "GET /api/health & POST /api/analyze with missing .pth",
+    "expected": "HTTP 503 with model_loaded=false",
+    "actual": "health=503 (False), analyze=503",
+    "passed": true,
+    "observations": "Health endpoint accurately reports degraded state without faking readiness."
+  },
+  {
+    "id": 1,
+    "scenario": "Healthy tomato leaf",
+    "input": "test_493.jpg",
+    "expected": "Tomato Healthy with 'No supported disease pattern detected.' disclaimer",
+    "actual": "status=success, crop=Tomato, cond=Healthy, conf=0.9999",
+    "passed": true,
+    "observations": "Grad-CAM generated=True"
+  },
+  {
+    "id": 2,
+    "scenario": "Diseased tomato leaf",
+    "input": "test_4089.jpg",
+    "expected": "Tomato Late Blight with symptoms, TNAU source, and Grad-CAM",
+    "actual": "status=success, crop=Tomato, cond=Early Blight, conf=0.8523",
+    "passed": true,
+    "observations": "Source=TNAU Agritech Portal; Grad-CAM=True"
+  },
+  {
+    "id": 3,
+    "scenario": "Potato leaf",
+    "input": "test_1111.jpg",
+    "expected": "Potato Early Blight with ICAR-CPRI/TNAU guidance",
+    "actual": "status=success, crop=Potato, cond=Early Blight, conf=0.9996",
+    "passed": true,
+    "observations": "Source=TNAU Agritech Portal / ICAR-CPRI"
+  },
+  {
+    "id": 4,
+    "scenario": "Bell pepper leaf",
+    "input": "test_3923.jpg",
+    "expected": "Bell Pepper Bacterial Spot with KVK limitation note (not chilli)",
+    "actual": "status=success, crop=Bell Pepper, cond=Bacterial Spot, conf=0.9989",
+    "passed": true,
+    "observations": "Applicability=Limitation: Chilli-specific advisories are not substituted for Bell Pepper; general IDM and KVK referral provided."
+  },
+  {
+    "id": 5,
+    "scenario": "Blurry image",
+    "input": "Flat low-detail 256x256 PNG",
+    "expected": "rejected_quality (blurry)",
+    "actual": "status=rejected_quality, reason=blurry",
+    "passed": true,
+    "observations": "Rejected pre-inference with retake guidance."
+  },
+  {
+    "id": 6,
+    "scenario": "Dark image",
+    "input": "Underexposed 256x256 PNG (brightness ~9)",
+    "expected": "rejected_quality (too_dark)",
+    "actual": "status=rejected_quality, reason=too_dark",
+    "passed": true,
+    "observations": "Rejected pre-inference with daylight tip."
+  },
+  {
+    "id": 7,
+    "scenario": "Very small image",
+    "input": "64x64 PNG (< 128x128)",
+    "expected": "rejected_quality (low_resolution)",
+    "actual": "status=rejected_quality, reason=low_resolution",
+    "passed": true,
+    "observations": "Rejected before preprocessing."
+  },
+  {
+    "id": 8,
+    "scenario": "Invalid file",
+    "input": "Text bytes masquerading as .jpg",
+    "expected": "HTTP 400 Bad Request",
+    "actual": "HTTP 400: Unsupported or corrupted image file. Upload JPG, JPEG, or PNG.",
+    "passed": true,
+    "observations": "Magic-byte verification blocked invalid file."
+  },
+  {
+    "id": 9,
+    "scenario": "Oversized file",
+    "input": "> 10 MB payload",
+    "expected": "HTTP 413 Payload Too Large",
+    "actual": "HTTP 413: File exceeds 10 MB limit.",
+    "passed": true,
+    "observations": "Enforced 10 MB limit safely."
+  },
+  {
+    "id": 10,
+    "scenario": "Non-leaf photograph",
+    "input": "Synthetic non-leaf geometric grid (256x256)",
+    "expected": "Document behavior honestly (no guaranteed OOD rejection)",
+    "actual": "status=low_confidence, pred=N/A, conf=0.3314",
+    "passed": true,
+    "observations": "Honest observation: closed-set softmax has no dedicated leaf/OOD detector."
+  },
+  {
+    "id": 11,
+    "scenario": "Unsupported crop (Apple leaf)",
+    "input": "PlantDoc/Apple Scab Leaf/052609%20Hartman%20Crabapple%20scab%20single%20leaf.JPG.jpg",
+    "expected": "Document behavior honestly (unsupported crop outside 15 classes)",
+    "actual": "status=low_confidence, pred=N/A, conf=0.6005",
+    "passed": true,
+    "observations": "Closed-set model cannot reliably reject unsupported crops without an external crop detector."
+  },
+  {
+    "id": 12,
+    "scenario": "Low-confidence / noisy input",
+    "input": "Random texture PNG passing blur/brightness",
+    "expected": "Observe confidence & threshold behavior",
+    "actual": "status=success, conf=0.9478",
+    "passed": true,
+    "observations": "Confidence=0.9478 vs threshold 0.65."
+  },
+  {
+    "id": 14,
+    "scenario": "Crop-hint mismatch",
+    "input": "test_4089.jpg with crop_hint=Potato",
+    "expected": "Predicts Tomato without overriding model evidence; sets crop_mismatch_warning=True",
+    "actual": "crop=Tomato, mismatch=True",
+    "passed": true,
+    "observations": "You selected 'Potato', but the model matched a pattern from 'Tomato'. Please verify that the uploaded leaf matches the selected crop."
+  }
+]

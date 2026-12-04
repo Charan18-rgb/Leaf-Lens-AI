@@ -1,0 +1,332 @@
+{
+  "Tomato___Bacterial_spot": {
+    "crop": "Tomato",
+    "condition_name": "Bacterial Leaf Spot",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A bacterial leaf and fruit disease spread by splashing rain, contaminated seeds, and handling wet foliage.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Small, water-soaked dark brown to black spots on leaves",
+      "Leaves may turn yellow and drop prematurely under severe infection",
+      "Raised, scabby spots with pale halos may appear on green fruits"
+    ],
+    "preventive_measures": [
+      "Use disease-free certified seeds",
+      "Avoid handling, pruning, or tying plants when foliage is wet",
+      "Practice a 2 to 3 year crop rotation with non-solanaceous crops",
+      "Remove and destroy infected crop debris after harvest"
+    ],
+    "source_title": "Crop Protection :: Diseases of Tomato",
+    "source_institution": "TNAU Agritech Portal",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+    "applicability_note": "Exact match for Tomato.",
+    "requires_kvk_referral": true
+  },
+  "Tomato___Early_blight": {
+    "crop": "Tomato",
+    "condition_name": "Early Blight",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A common fungal leaf disease that usually begins on older lower leaves and reduces plant vigor.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Brown to black spots starting on older, lower leaves",
+      "Distinct concentric rings forming a target-board or bull's-eye pattern",
+      "Yellow halo surrounding lesions followed by leaf yellowing"
+    ],
+    "preventive_measures": [
+      "Remove and destroy infected plant debris from the field",
+      "Use disease-free seeds and practice crop rotation",
+      "Maintain proper spacing to reduce prolonged leaf wetness"
+    ],
+    "source_title": "Crop Protection :: Diseases of Tomato",
+    "source_institution": "TNAU Agritech Portal",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+    "applicability_note": "Exact match for Tomato.",
+    "requires_kvk_referral": true
+  },
+  "Tomato___Late_blight": {
+    "crop": "Tomato",
+    "condition_name": "Late Blight",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A fast-spreading water-mold disease favored by cool, humid, or rainy weather that can quickly damage leaves and fruits.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Irregular water-soaked greenish-brown to dark patches on leaves and stems",
+      "White downy growth on leaf undersides during cool, humid weather",
+      "Rapid browning and collapse of foliage under prolonged wetness"
+    ],
+    "preventive_measures": [
+      "Prefer resistant or tolerant tomato varieties where available (e.g., ICAR-IIHR Arka Abhed)",
+      "Avoid overhead irrigation to minimize leaf wetness duration",
+      "Remove and destroy infected plants and volunteer solanaceous weeds"
+    ],
+    "source_title": "Crop Protection :: Diseases of Tomato",
+    "source_institution": "TNAU Agritech Portal / ICAR-IIHR",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+    "applicability_note": "Exact match for Tomato.",
+    "requires_kvk_referral": true
+  },
+  "Tomato___Leaf_Mold": {
+    "crop": "Tomato",
+    "condition_name": "Leaf Mold",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A fungal foliage condition that thrives in high humidity and crowded or poorly ventilated plantings.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Pale green or yellow spots on the upper leaf surface",
+      "Olive-green to greyish-brown velvety mold growth on the corresponding underside"
+    ],
+    "preventive_measures": [
+      "General Integrated Disease Management (IDM): increase plant spacing and ventilation to lower canopy humidity",
+      "Avoid overhead watering and remove heavily affected lower leaves",
+      "Consult your local Krishi Vigyan Kendra (KVK) for verified local management guidance (no dedicated TNAU/ICAR disease page located)"
+    ],
+    "source_title": "Local KVK Referral (No dedicated TNAU/ICAR disease page located)",
+    "source_institution": "ICAR Krishi Vigyan Kendra (KVK) Portal",
+    "source_url": "https://kvk.icar.gov.in/",
+    "applicability_note": "Limitation: No verified TNAU/ICAR disease-specific advisory page located; general IDM and KVK referral provided.",
+    "requires_kvk_referral": true
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "crop": "Tomato",
+    "condition_name": "Septoria Leaf Spot",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A fungal spotting disease that mainly affects lower leaves first and spreads upward during rainy or humid periods.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Numerous small circular spots with dark borders and grey-white centers",
+      "Typically begins on older, lower leaves and causes premature leaf drop"
+    ],
+    "preventive_measures": [
+      "Remove solanaceous weeds and infected crop debris",
+      "Practice crop rotation with non-solanaceous crops",
+      "Use clean seeds and avoid working among wet plants"
+    ],
+    "source_title": "Crop Protection :: Diseases of Tomato",
+    "source_institution": "TNAU Agritech Portal",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+    "applicability_note": "Exact match for Tomato.",
+    "requires_kvk_referral": true
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "crop": "Tomato",
+    "condition_name": "Two-Spotted Spider Mites (Pest-Related Condition)",
+    "condition_type": "pest",
+    "is_healthy": false,
+    "description": "A sap-sucking mite pest infestation (not a microbial disease) that tends to build up during hot, dry weather.",
+    "screening_disclaimer": "Preliminary AI screening prediction for a pest-related condition, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Fine yellow chlorotic stippling and bronzing on leaves",
+      "Fine webbing on leaf undersides during hot, dry weather",
+      "Leaves dry up and drop under heavy mite feeding"
+    ],
+    "preventive_measures": [
+      "Maintain regular irrigation to avoid drought stress, which worsens mite outbreaks",
+      "Remove solanaceous weed hosts and old crop residues",
+      "Consult your local KVK before applying acaricides to confirm economic threshold levels"
+    ],
+    "source_title": "Crop Protection :: Insect Pests of Tomato (General IPM)",
+    "source_institution": "TNAU Agritech Portal / ICAR KVK",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insect_veg_tomato.html",
+    "applicability_note": "Partial applicability: Tomato IPM portal cited; specific mite intervention thresholds require local KVK consultation.",
+    "requires_kvk_referral": true
+  },
+  "Tomato___Target_Spot": {
+    "crop": "Tomato",
+    "condition_name": "Target Spot",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A fungal leaf-spotting condition that produces dark ringed lesions resembling targets on foliage.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Small necrotic brown lesions that expand with light-brown centers and concentric rings"
+    ],
+    "preventive_measures": [
+      "General IDM: remove and destroy infected plant debris and improve field ventilation",
+      "Practice crop rotation with non-host crops",
+      "Consult your local Krishi Vigyan Kendra (KVK) for verified local management guidance (no dedicated TNAU/ICAR disease page located)"
+    ],
+    "source_title": "Local KVK Referral (No dedicated TNAU/ICAR disease page located)",
+    "source_institution": "ICAR Krishi Vigyan Kendra (KVK) Portal",
+    "source_url": "https://kvk.icar.gov.in/",
+    "applicability_note": "Limitation: No verified TNAU/ICAR disease-specific advisory page located; general IDM and KVK referral provided.",
+    "requires_kvk_referral": true
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "crop": "Tomato",
+    "condition_name": "Tomato Yellow Leaf Curl Virus",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A viral infection transmitted by whiteflies that stunts plant growth and curls young leaves upward.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Upward curling and yellowing of leaf margins",
+      "Severe plant stunting and reduced leaf size"
+    ],
+    "preventive_measures": [
+      "Raise seedlings under insect-proof nursery nets to block whitefly vectors",
+      "Install yellow sticky traps to monitor and trap whiteflies",
+      "Rogue out and destroy early-infected plants to limit spread"
+    ],
+    "source_title": "Crop Protection :: Diseases of Tomato",
+    "source_institution": "TNAU Agritech Portal",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+    "applicability_note": "Exact match for Tomato.",
+    "requires_kvk_referral": true
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "crop": "Tomato",
+    "condition_name": "Tomato Mosaic Virus",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A contagious viral infection easily spread through contaminated seeds, hands, or pruning tools.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Light and dark green mottled mosaic patterns on leaves",
+      "Leaf distortion or curling in young foliage"
+    ],
+    "preventive_measures": [
+      "Use disease-free certified seeds",
+      "Sanitize hands and pruning tools before handling healthy plants",
+      "Remove and destroy infected plants and volunteer weeds"
+    ],
+    "source_title": "Crop Protection :: Diseases of Tomato",
+    "source_institution": "TNAU Agritech Portal",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+    "applicability_note": "Exact match for Tomato.",
+    "requires_kvk_referral": true
+  },
+  "Tomato___healthy": {
+    "crop": "Tomato",
+    "condition_name": "Healthy",
+    "condition_type": "healthy",
+    "is_healthy": true,
+    "description": "No visible symptoms matching the supported tomato diseases or spider mite condition were detected on this leaf.",
+    "screening_disclaimer": "No supported disease pattern detected. This does not guarantee that the plant is completely disease-free. The model only evaluates the supported classes.",
+    "symptoms": [
+      "No visible lesions, spots, mosaic mottling, or mite stippling matched supported tomato conditions"
+    ],
+    "preventive_measures": [
+      "Continue using disease-free certified seeds and balanced irrigation",
+      "Maintain proper plant spacing and regular field scouting",
+      "Keep field boundaries free of solanaceous weeds"
+    ],
+    "source_title": "Crop Protection :: Diseases of Tomato",
+    "source_institution": "TNAU Agritech Portal",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+    "applicability_note": "Screening disclaimer applies; unsupported conditions or early asymptomatic infections cannot be ruled out.",
+    "requires_kvk_referral": false
+  },
+  "Potato___Early_blight": {
+    "crop": "Potato",
+    "condition_name": "Early Blight",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A fungal leaf disease of potato appearing first on older foliage as dark ringed spots.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Small dark brown to black spots on older lower leaves",
+      "Characteristic concentric target-board rings inside lesions"
+    ],
+    "preventive_measures": [
+      "Use certified disease-free seed tubers",
+      "Practice crop rotation with non-solanaceous crops",
+      "Remove and destroy infected crop residues and collateral hosts"
+    ],
+    "source_title": "Crop Protection :: Diseases of Potato",
+    "source_institution": "TNAU Agritech Portal / ICAR-CPRI",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato.html",
+    "applicability_note": "Exact match for Potato.",
+    "requires_kvk_referral": true
+  },
+  "Potato___Late_blight": {
+    "crop": "Potato",
+    "condition_name": "Late Blight",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A destructive water-mold disease of potato in cool, wet, or foggy weather that requires urgent field monitoring.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Water-soaked pale green to dark brown spots starting near leaf tips or margins",
+      "White downy growth on leaf undersides during cool, humid weather",
+      "Rapid foliage browning and collapse if unchecked"
+    ],
+    "preventive_measures": [
+      "Plant healthy, certified, disease-free seed potatoes",
+      "Ensure proper ridge and furrow drainage to avoid water stagnation",
+      "Follow local KVK weather advisories and timely haulm cutting before harvest"
+    ],
+    "source_title": "Crop Protection :: Diseases of Potato",
+    "source_institution": "TNAU Agritech Portal / ICAR-CPRI",
+    "source_url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato.html",
+    "applicability_note": "Exact match for Potato.",
+    "requires_kvk_referral": true
+  },
+  "Potato___healthy": {
+    "crop": "Potato",
+    "condition_name": "Healthy",
+    "condition_type": "healthy",
+    "is_healthy": true,
+    "description": "No visible symptoms matching supported potato early or late blight patterns were detected on this leaf.",
+    "screening_disclaimer": "No supported disease pattern detected. This does not guarantee that the plant is completely disease-free. The model only evaluates the supported classes.",
+    "symptoms": [
+      "No supported early blight or late blight symptoms detected on the uploaded potato leaf"
+    ],
+    "preventive_measures": [
+      "Continue using certified disease-free seed tubers",
+      "Maintain good field drainage and routine weather-based scouting"
+    ],
+    "source_title": "ICAR-Central Potato Research Institute (CPRI) Advisories",
+    "source_institution": "ICAR-CPRI",
+    "source_url": "https://cpri.icar.gov.in/",
+    "applicability_note": "Screening disclaimer applies; unsupported conditions or tuber-borne issues cannot be ruled out.",
+    "requires_kvk_referral": false
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "crop": "Bell Pepper",
+    "condition_name": "Bacterial Spot",
+    "condition_type": "disease",
+    "is_healthy": false,
+    "description": "A bacterial spotting condition affecting bell pepper leaves, spread by water splash and contaminated seed.",
+    "screening_disclaimer": "Preliminary AI screening prediction only, not a confirmed agricultural diagnosis.",
+    "symptoms": [
+      "Small, water-soaked dark lesions on leaves that may turn necrotic",
+      "Severe infection can cause yellowing and premature leaf drop"
+    ],
+    "preventive_measures": [
+      "General IDM: use certified disease-free seeds and clean nursery media",
+      "Avoid overhead irrigation and avoid handling plants while foliage is wet",
+      "Practice 2 to 3 year rotation with non-solanaceous crops and consult your local KVK (no dedicated Bell Pepper-specific Indian extension page located; chilli advisories are not substituted)"
+    ],
+    "source_title": "Local KVK Referral (No verified Bell Pepper-specific Indian extension page located)",
+    "source_institution": "ICAR Krishi Vigyan Kendra (KVK) Portal",
+    "source_url": "https://kvk.icar.gov.in/",
+    "applicability_note": "Limitation: Chilli-specific advisories are not substituted for Bell Pepper; general IDM and KVK referral provided.",
+    "requires_kvk_referral": true
+  },
+  "Pepper,_bell___healthy": {
+    "crop": "Bell Pepper",
+    "condition_name": "Healthy",
+    "condition_type": "healthy",
+    "is_healthy": true,
+    "description": "No visible symptoms matching supported bell pepper bacterial spot were detected on this leaf.",
+    "screening_disclaimer": "No supported disease pattern detected. This does not guarantee that the plant is completely disease-free. The model only evaluates the supported classes.",
+    "symptoms": [
+      "No supported bacterial spot pattern detected on the uploaded bell pepper leaf"
+    ],
+    "preventive_measures": [
+      "Use clean seeds, maintain well-drained beds, and avoid overhead watering",
+      "Scout plants regularly and consult local KVK if new symptoms appear"
+    ],
+    "source_title": "ICAR Krishi Vigyan Kendra (KVK) Portal",
+    "source_institution": "ICAR KVK Portal",
+    "source_url": "https://kvk.icar.gov.in/",
+    "applicability_note": "Screening disclaimer applies; unsupported pests or diseases cannot be ruled out.",
+    "requires_kvk_referral": false
+  }
+}

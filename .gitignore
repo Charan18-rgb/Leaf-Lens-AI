@@ -1,0 +1,20 @@
+# Datasets & Models
+/data/
+backend/models/*.pth
+backend/models/*.history.json
+ml/*.png
+ml/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+backend/leaflens_history.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+*.local
